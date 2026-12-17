@@ -9,7 +9,7 @@ const AU = (str) => {
   // @see {@link https://abr.business.gov.au/Help/AbnFormat}
   const weights = [10, 1, 3, 5, 7, 9, 11, 13, 15, 17, 19];
   str = str.replace(/^AU/, '');
-  const ABN = (parseInt(str.slice(0, 1), 10) - 1).toString() + str.slice(1);
+  const ABN = (Number.parseInt(str.slice(0, 1), 10) - 1).toString() + str.slice(1);
   let total = 0;
   for (let i = 0; i < 11; i++) {
     total += weights[i] * ABN.charAt(i);
