@@ -58,7 +58,7 @@ export default function isDate(input, options) {
     if (dateObj.y.length === 2) {
       const parsedYear = parseInt(dateObj.y, 10);
 
-      if (isNaN(parsedYear)) {
+      if (Number.isNaN(parsedYear)) {
         return false;
       }
 
