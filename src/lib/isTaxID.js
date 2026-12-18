@@ -85,7 +85,7 @@ function isCanadianSIN(input) {
     .filter((_, idx) => !(idx % 2))
     .concat(even)
     .map(i => Number(i))
-    .reduce((acc, cur) => acc + cur);
+    .reduce((acc, cur) => acc + cur, 0);
 
   return (total % 10 === 0);
 }
