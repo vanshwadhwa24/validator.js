@@ -40,11 +40,11 @@ const PT = (str) => {
 
   const tin = match[2];
 
-  const checksum = 11 - (algorithms.reverseMultiplyAndSum(tin.split('').slice(0, 8).map(a => parseInt(a, 10)), 9) % 11);
+  const checksum = 11 - (algorithms.reverseMultiplyAndSum(tin.split('').slice(0, 8).map(a => Number.parseInt(a, 10)), 9) % 11);
   if (checksum > 9) {
-    return parseInt(tin[8], 10) === 0;
+    return Number.parseInt(tin[8], 10) === 0;
   }
-  return checksum === parseInt(tin[8], 10);
+  return checksum === Number.parseInt(tin[8], 10);
 };
 
 export const vatMatchers = {
