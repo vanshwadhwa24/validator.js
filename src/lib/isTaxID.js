@@ -190,7 +190,7 @@ function deDeCheck(tin) {
 
   // In case of triplicate value only two digits are allowed next to each other
   if (occurrences[0].length === 3) {
-    const trip_locations = occurrences[0].split('').map(a => parseInt(a, 10));
+    const trip_locations = occurrences[0].split('').map(a => Number.parseInt(a, 10));
     let recurrent = 0; // Amount of neighbor occurrences
     for (let i = 0; i < trip_locations.length - 1; i++) {
       if (trip_locations[i] + 1 === trip_locations[i + 1]) {
