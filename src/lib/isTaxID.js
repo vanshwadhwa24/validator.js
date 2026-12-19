@@ -947,7 +947,7 @@ function validateCnpj(cnpj) {
   let remainder = sum % 11;
   let firstDV = remainder < 2 ? 0 : 11 - remainder;
 
-  if (firstDV !== parseInt(checkDigits.charAt(0), 10)) {
+  if (firstDV !== Number.parseInt(checkDigits.charAt(0), 10)) {
     return false;
   }
 
@@ -962,7 +962,7 @@ function validateCnpj(cnpj) {
   remainder = sum % 11;
   let secondDV = remainder < 2 ? 0 : 11 - remainder;
 
-  return secondDV === parseInt(checkDigits.charAt(1), 10);
+  return secondDV === Number.parseInt(checkDigits.charAt(1), 10);
 }
 
 function ptBrCheck(tin) {
