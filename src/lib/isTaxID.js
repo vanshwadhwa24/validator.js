@@ -385,7 +385,7 @@ function enUsCheck(tin) {
 function esArCheck(tin) {
   let accum = 0;
   let digits = tin.split('');
-  let digit = parseInt(digits.pop(), 10);
+  let digit = Number.parseInt(digits.pop(), 10);
   for (let i = 0; i < digits.length; i++) {
     accum += digits[9 - i] * (2 + (i % 6));
   }
