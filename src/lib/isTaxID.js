@@ -1165,7 +1165,7 @@ function svSeCheck(tin) {
  */
 function ukUaCheck(tin) {
   // Calculate check digit
-  const digits = tin.split('').map(a => parseInt(a, 10));
+  const digits = tin.split('').map(a => Number.parseInt(a, 10));
   const multipliers = [-1, 5, 7, 9, 4, 6, 10, 5, 7];
   let checksum = 0;
   for (let i = 0; i < multipliers.length; i++) {
