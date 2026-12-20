@@ -78,7 +78,7 @@ const validators = {
 
     const checkDigits = '0123456789ABCDEFHJKLMNPRSTUVWXY';
 
-    const idAsNumber = (parseInt(str.slice(0, 6), 10) * 1000) + parseInt(str.slice(7, 10), 10);
+    const idAsNumber = (Number.parseInt(str.slice(0, 6), 10) * 1000) + Number.parseInt(str.slice(7, 10), 10);
     const remainder = idAsNumber % 31;
     const checkDigit = checkDigits[remainder];
 
